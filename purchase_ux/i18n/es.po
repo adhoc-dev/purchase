@@ -514,12 +514,12 @@ msgstr "Establecer como facturado"
 #: model:ir.model.fields,field_description:purchase_ux.field_res_company__skip_upload
 #: model:ir.model.fields,field_description:purchase_ux.field_res_config_settings__skip_upload
 msgid "Skip Bill File Upload"
-msgstr ""
+msgstr "Omitir la carga del archivo de factura"
 
 #. module: purchase_ux
 #: model:ir.model.fields,field_description:purchase_ux.field_purchase_order__skip_upload
 msgid "Skip File Upload"
-msgstr ""
+msgstr "Omitir la carga del archivo"
 
 #. module: purchase_ux
 #: model_terms:ir.ui.view,arch_db:purchase_ux.purchase_order_form
@@ -570,7 +570,7 @@ msgstr "Esperando facturas"
 msgid ""
 "When enabled, bills will be created directly without requiring file upload "
 "in purchase orders."
-msgstr ""
+msgstr "Si está activado, las facturas se crean directamente desde la orden de compra, sin pedir que se suba el archivo."
 
 #. module: purchase_ux
 #: model_terms:ir.ui.view,arch_db:purchase_ux.purchase_order_line_add_to_invoice_form
